@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastre-se | Arte do Caboclo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="img/logo_art.png" alt="Logo Arte do Caboclo">
+            </a>
+        </div>
+        <nav>
+            <ul class="menu">
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="index.html">Lojas</a></li>
+                <li><a href="#Contatos">Contatos</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="cadastro.html">Cadastrar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="cadastro-section">
+        <div class="cadastro-container">
+            <h2>Crie sua conta</h2>
+            <form id="form-cadastro" action="/cadastro" method="POST">
+                <div class="input-group">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome" required>
+                </div>
+                <div class="input-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="input-group">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" name="senha" required>
+                </div>
+                <div class="input-group">
+                    <label for="tipo">Você é:</label>
+                    <select id="tipo" name="tipo" required>
+                        <option value="artesao">Artesão/Empreendedor</option>
+                        <option value="colaborador">Colaborador/Comprador</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-cadastrar">Cadastrar</button>
+            </form>
+            <p>Já tem uma conta? <a href="login.html">Faça login</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Arte do Caboclo. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="cadastro.js"></script>
+</body>
+</html>

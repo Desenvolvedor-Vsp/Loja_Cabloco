@@ -1,0 +1,195 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Rubik", sans-serif;
+    box-sizing: border-box;
+}
+
+
+/* Container principal */
+#container {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    /*padding-bottom: 60px;*/
+    background-image: url("img/bgsite.jpg");
+}
+
+/* Coluna do formulário */
+#login_form_column {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    max-width: 50%;
+}
+
+/* Coluna da imagem */
+#image_column {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background-color: #f1b05f; /* Cor de fallback caso a imagem não carregue */
+}
+
+#image_column img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Estilos do formulário */
+#login_form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 450px;
+    background-color: #f1b05f;
+    padding: 30px 40px;
+    border-radius: 8px;
+    gap: 30px;
+    box-shadow: 5px 5px 8px rgba(0, 0, 0, 0.336);
+}
+
+/* Form Header */
+#form_header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#form_header h1 {
+    font-size: 40px;
+    position: relative;
+    color: #333;
+}
+
+#form_header h1::before {
+    position: absolute;
+    content: '';
+    width: 40%;
+    height: 3px;
+    bottom: 10px;
+    border-radius: 5px;
+}
+
+/* Social Media */
+#social_media {
+    display: flex;
+    justify-content: space-around;
+}
+
+#social_media img {
+    width: 35px;
+    transition: transform 0.3s ease;
+}
+
+#social_media img:hover {
+    transform: scale(1.2);
+}
+
+/* Inputs */
+#inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-box label {
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+}
+
+.input-field {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 3px;
+    border-bottom: 1px solid brown;
+    cursor: text;
+    margin-top: 5px;
+}
+
+.input-field i {
+    font-size: 18px;
+    color: #333;
+} 
+
+.input-field input {
+    border: none;
+    width: 100%;
+    background-color: transparent;
+    font-size: 18px;
+    padding: 0px 5px;
+}
+
+.input-field input:focus {
+    outline: none;
+}
+
+/* Forgot password */
+#forgot_password {
+    text-align: right;
+    margin-top: 10px;
+}
+
+#forgot_password a {
+    text-decoration: none;
+    color: #333;
+    font-size: 12px;
+    transition: color 0.3s ease;
+}
+
+#forgot_password a:hover {
+    color: brown;
+}
+
+/* Login Button */
+#login_button {
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 18px;
+    cursor: pointer;
+    background-color: brown;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+#login_button:hover {
+    transform: scale(1.05);
+    background-color: #8B0000;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    #container {
+        flex-direction: column;
+    }
+    
+    #login_form_column,
+    #image_column {
+        max-width: 100%;
+        flex: none;
+        width: 100%;
+    }
+    
+    #image_column {
+        height: 200px;
+        order: -1; /* Coloca a imagem acima do formulário em mobile */
+    }
+    
+    #login_form {
+        max-width: 100%;
+        padding: 20px;
+    }
+}
